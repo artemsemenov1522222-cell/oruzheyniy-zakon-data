@@ -7,10 +7,10 @@
   "intended_use": "Перечень профильных НПА и официальные разъяснения Росгвардии",
   "url": "https://rosguard.gov.ru/ru/page/index/oruzhejnaya-gramotnost",
   "http_status": 200,
-  "fetched_at": "2026-12-07T08:10:45+00:00",
+  "fetched_at": "2026-12-08T02:00:58+00:00",
   "page_title": "Оружейная грамотность – Росгвардия",
-  "sha256": "cf325fd036433de1deb338beac99352ae4a1b5910fa3a492138228483d064c33",
-  "content_length": 178041,
+  "sha256": "72017cd73ffd4417e642828537b1974ea40344fef4a1cb5f99c341fd4585f315",
+  "content_length": 178062,
   "metadata": {
     "revision_dates_found": [],
     "latest_revision_date": null,
