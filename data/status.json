@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T18:25:46+00:00",
+  "generated_at": "2026-12-09T11:21:51+00:00",
   "overall_status": "partial",
   "total": 4,
   "successful": 3,
@@ -19,7 +19,7 @@
       "source_type": "official_api",
       "trust_level": "primary",
       "status": "error",
-      "checked_at": "2026-12-08T18:23:38+00:00",
+      "checked_at": "2026-12-09T11:19:43+00:00",
       "previous_snapshot_available": false,
       "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error timed out>"
     },
@@ -30,7 +30,7 @@
       "source_type": "official_publication_copy",
       "trust_level": "primary_publication",
       "status": "ok",
-      "checked_at": "2026-12-08T18:23:38+00:00",
+      "checked_at": "2026-12-09T11:19:43+00:00",
       "sha256": "863cd588de2948d83db41340815692986bf4881352a656c1ec1242876187e904",
       "snapshot_file": "data/snapshots/rg_236_fz.json"
     },
@@ -41,7 +41,7 @@
       "source_type": "public_legal_system",
       "trust_level": "verification",
       "status": "ok",
-      "checked_at": "2026-12-08T18:23:38+00:00",
+      "checked_at": "2026-12-09T11:19:43+00:00",
       "sha256": "1bd5d41a9446d31f00ebad53c65fc2c897283ffd549f9ae534d57f07cb3b87ed",
       "snapshot_file": "data/snapshots/consultant_150_fz.json"
     },
@@ -52,8 +52,8 @@
       "source_type": "official_agency",
       "trust_level": "primary_guidance",
       "status": "ok",
-      "checked_at": "2026-12-08T18:23:38+00:00",
-      "sha256": "667980349b9a2514fd10813e5eb77406f2dd1fd551d9b3a4d2e4000f6bea20a8",
+      "checked_at": "2026-12-09T11:19:43+00:00",
+      "sha256": "10659b340d5db22589cf2c503923c10534d133bbabf7d618b95b7a3fdee8cb44",
       "snapshot_file": "data/snapshots/rosguard_weapon_literacy.json"
     }
   ]
