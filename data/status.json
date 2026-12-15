@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:05:21+00:00",
+  "generated_at": "2026-12-15T13:58:26+00:00",
   "overall_status": "partial",
   "total": 4,
-  "successful": 3,
-  "failed": 1,
+  "successful": 2,
+  "failed": 2,
   "policy": {
     "automatic_publication": false,
     "admin_review_required": true,
@@ -19,7 +19,7 @@
       "source_type": "official_api",
       "trust_level": "primary",
       "status": "error",
-      "checked_at": "2026-12-14T14:02:54+00:00",
+      "checked_at": "2026-12-15T13:55:16+00:00",
       "previous_snapshot_available": false,
       "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error timed out>"
     },
@@ -30,7 +30,7 @@
       "source_type": "official_publication_copy",
       "trust_level": "primary_publication",
       "status": "ok",
-      "checked_at": "2026-12-14T14:02:54+00:00",
+      "checked_at": "2026-12-15T13:55:16+00:00",
       "sha256": "863cd588de2948d83db41340815692986bf4881352a656c1ec1242876187e904",
       "snapshot_file": "data/snapshots/rg_236_fz.json"
     },
@@ -40,10 +40,10 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/",
       "source_type": "public_legal_system",
       "trust_level": "verification",
-      "status": "ok",
-      "checked_at": "2026-12-14T14:02:54+00:00",
-      "sha256": "1bd5d41a9446d31f00ebad53c65fc2c897283ffd549f9ae534d57f07cb3b87ed",
-      "snapshot_file": "data/snapshots/consultant_150_fz.json"
+      "status": "error",
+      "checked_at": "2026-12-15T13:55:16+00:00",
+      "previous_snapshot_available": true,
+      "error": "RuntimeError: Источник недоступен после 2 попыток: The read operation timed out"
     },
     {
       "source_id": "rosguard_weapon_literacy",
@@ -52,8 +52,8 @@
       "source_type": "official_agency",
       "trust_level": "primary_guidance",
       "status": "ok",
-      "checked_at": "2026-12-14T14:02:54+00:00",
-      "sha256": "fd93b60df9c7433c02a7dede99cbb3fd812c74b81a394b39fddb6389d57c0b14",
+      "checked_at": "2026-12-15T13:55:16+00:00",
+      "sha256": "535679ecd5f4cd868d60d6b67616693db1eaf115f8605dfe8f069eb53280f80b",
       "snapshot_file": "data/snapshots/rosguard_weapon_literacy.json"
     }
   ]
