@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T06:01:24+00:00",
+  "generated_at": "2026-12-23T13:49:15+00:00",
   "overall_status": "partial",
   "total": 4,
-  "successful": 3,
-  "failed": 1,
+  "successful": 2,
+  "failed": 2,
   "policy": {
     "automatic_publication": false,
     "admin_review_required": true,
@@ -19,7 +19,7 @@
       "source_type": "official_api",
       "trust_level": "primary",
       "status": "error",
-      "checked_at": "2026-12-23T05:59:14+00:00",
+      "checked_at": "2026-12-23T13:47:03+00:00",
       "previous_snapshot_available": false,
       "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error timed out>"
     },
@@ -30,7 +30,7 @@
       "source_type": "official_publication_copy",
       "trust_level": "primary_publication",
       "status": "ok",
-      "checked_at": "2026-12-23T05:59:14+00:00",
+      "checked_at": "2026-12-23T13:47:03+00:00",
       "sha256": "863cd588de2948d83db41340815692986bf4881352a656c1ec1242876187e904",
       "snapshot_file": "data/snapshots/rg_236_fz.json"
     },
@@ -41,7 +41,7 @@
       "source_type": "public_legal_system",
       "trust_level": "verification",
       "status": "ok",
-      "checked_at": "2026-12-23T05:59:14+00:00",
+      "checked_at": "2026-12-23T13:47:03+00:00",
       "sha256": "4e1f4e81e65dae3a2b41a445b67230a5aa00f190673081abd39d0d0b7adc20f2",
       "snapshot_file": "data/snapshots/consultant_150_fz.json"
     },
@@ -51,10 +51,10 @@
       "url": "https://rosguard.gov.ru/ru/page/index/oruzhejnaya-gramotnost",
       "source_type": "official_agency",
       "trust_level": "primary_guidance",
-      "status": "ok",
-      "checked_at": "2026-12-23T05:59:14+00:00",
-      "sha256": "90f6743660947396c4dd7523cf98929e675db3ef69aa51827e6b5e6f84c92635",
-      "snapshot_file": "data/snapshots/rosguard_weapon_literacy.json"
+      "status": "error",
+      "checked_at": "2026-12-23T13:47:03+00:00",
+      "previous_snapshot_available": true,
+      "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
     }
   ]
 }
