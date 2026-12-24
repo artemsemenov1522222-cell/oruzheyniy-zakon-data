@@ -6,7 +6,7 @@
   "law_number": "150-ФЗ",
   "law_date": "13.12.1996",
   "revision_date": null,
-  "generated_at": "2026-12-24T06:08:18+00:00",
+  "generated_at": "2026-12-24T14:20:07+00:00",
   "source_type": "public_legal_system",
   "source_name": "КонсультантПлюс",
   "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/",
@@ -14,9 +14,9 @@
   "automatic_publication": false,
   "preamble": "Настоящий Федеральный закон регулирует правоотношения, возникающие при обороте гражданского, служебного, боевого стрелкового и холодного оружия на территории Российской Федерации и на искусственных островах, установках, сооружениях, расположенных в пределах российского сектора Каспийского моря, которые предназначены для разведки, добычи, перевалки нефти и (или) газа, разработки нефтяных и (или) газовых месторождений и в отношении которых Российская Федерация осуществляет юрисдикцию, направлен на защиту жизни и здоровья граждан, собственности, обеспечение общественной безопасности, охрану природы и природных ресурсов, обеспечение развития связанных с использованием спортивного оружия видов спорта, укрепление международного сотрудничества в борьбе с преступностью и незаконным распространением оружия.\n\n(см. текст в предыдущей редакции )",
   "article_count_discovered": 41,
-  "article_count_saved": 41,
-  "error_count": 0,
-  "combined_sha256": "ddede4cfe42715677adda3f7805ba3813c9379b7a0f43730c54c2797b4d10f57",
+  "article_count_saved": 34,
+  "error_count": 7,
+  "combined_sha256": "e2f16ca68b8db9658455bbf01f3e66101804a8e18196a56df392529682870796",
   "articles": [
     {
       "number": "1",
@@ -28,17 +28,6 @@
       "file": "data/law_150/articles/article_1.json",
       "clean_sha256": "a544581f0c9a5b6bb29cfbadcad104d13cec631ece8f27f213ce73c328be0d7e",
       "content_length": 9950
-    },
-    {
-      "number": "2",
-      "title": "Виды оружия",
-      "heading": "Статья 2. Виды оружия",
-      "sort_order": 2,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/e20da77805af6137b04adab82a47aeb6e2bf0405/",
-      "file": "data/law_150/articles/article_2.json",
-      "clean_sha256": "a39fd34f50149007a6a6a12ed93370494a41d2235946d1589940fb026fdcdd0a",
-      "content_length": 426
     },
     {
       "number": "3",
@@ -85,17 +74,6 @@
       "content_length": 4374
     },
     {
-      "number": "6",
-      "title": "Ограничения, устанавливаемые на оборот гражданского и служебного оружия",
-      "heading": "Статья 6. Ограничения, устанавливаемые на оборот гражданского и служебного оружия",
-      "sort_order": 7,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/d542c9b621f4c3b3add21c37bd569cd489aea5e8/",
-      "file": "data/law_150/articles/article_6.json",
-      "clean_sha256": "a4e54284fdcf510fa5413c18b5da867aafef6c47566182c88da35ea28eda318c",
-      "content_length": 11060
-    },
-    {
       "number": "6.1",
       "title": "Медицинское освидетельствование на наличие медицинских противопоказаний к владению оружием",
       "heading": "Статья 6.1. Медицинское освидетельствование на наличие медицинских противопоказаний к владению оружием",
@@ -105,17 +83,6 @@
       "file": "data/law_150/articles/article_6_1.json",
       "clean_sha256": "5a76e6930002453215b5ef92815f6551c7ccb4b50e669ab29348c675c1494233",
       "content_length": 8778
-    },
-    {
-      "number": "7",
-      "title": "Обязательные требования к гражданскому и служебному оружию и патронам к нему",
-      "heading": "Статья 7. Обязательные требования к гражданскому и служебному оружию и патронам к нему",
-      "sort_order": 9,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/9fbb02eadd9cf4df3d994899fcfaa408326e5bad/",
-      "file": "data/law_150/articles/article_7.json",
-      "clean_sha256": "1f93c988c8bd02c56e76ce5dc643d2abc28a3a66da0a85df75860a554fecc63b",
-      "content_length": 4782
     },
     {
       "number": "8",
@@ -129,17 +96,6 @@
       "content_length": 2031
     },
     {
-      "number": "9",
-      "title": "Лицензирование приобретения, экспонирования и коллекционирования оружия и патронов к нему",
-      "heading": "Статья 9. Лицензирование приобретения, экспонирования и коллекционирования оружия и патронов к нему",
-      "sort_order": 11,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/ff61e749e3b0c0b85e7f2619e7064161a3dd1e66/",
-      "file": "data/law_150/articles/article_9.json",
-      "clean_sha256": "64abee5c9c7a1da35fcc627652f4f10a8b8b96bf291b1dd9e62db6d438639ec5",
-      "content_length": 8210
-    },
-    {
       "number": "9.1",
       "title": "Лицензирование разработки, производства, испытания, хранения, ремонта и утилизации гражданского и служебного оружия и основных частей огнестрельного оружия, торговли гражданским и служебным оружием и основными частями огнестрельного оружия, а также разработки, производства, испытания, хранения, реализации и утилизации патронов к гражданскому и служебному оружию и составных частей патронов к гражданскому и служебному оружию",
       "heading": "Статья 9.1. Лицензирование разработки, производства, испытания, хранения, ремонта и утилизации гражданского и служебного оружия и основных частей огнестрельного оружия, торговли гражданским и служебным оружием и основными частями огнестрельного оружия, а также разработки, производства, испытания, хранения, реализации и утилизации патронов к гражданскому и служебному оружию и составных частей патронов к гражданскому и служебному оружию",
@@ -149,17 +105,6 @@
       "file": "data/law_150/articles/article_9_1.json",
       "clean_sha256": "ebcf9bcab24cb38f02f5aacb8397df03a4fae28b37017592f258418027b11b2e",
       "content_length": 865
-    },
-    {
-      "number": "9.2",
-      "title": "Ведение реестров лицензий и разрешений",
-      "heading": "Статья 9.2. Ведение реестров лицензий и разрешений",
-      "sort_order": 13,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/f2237bf1308adefb5cf07363623532506147a5c3/",
-      "file": "data/law_150/articles/article_9_2.json",
-      "clean_sha256": "dc13de20e632355a29986366295cf85eda1e4a8b6d62a9bcbd611eaf8afffb88",
-      "content_length": 3681
     },
     {
       "number": "10",
@@ -404,17 +349,6 @@
       "content_length": 5133
     },
     {
-      "number": "27",
-      "title": "Изъятие оружия и патронов к нему",
-      "heading": "Статья 27. Изъятие оружия и патронов к нему",
-      "sort_order": 36,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/2215c48a57ea8ed6877ecb5717f7979a53275552/",
-      "file": "data/law_150/articles/article_27.json",
-      "clean_sha256": "e4915f83517e835b7f59796a83c8e765b3c58d4ce44eaa7d708816c325866ab6",
-      "content_length": 6444
-    },
-    {
       "number": "28",
       "title": "Контроль за оборотом оружия",
       "heading": "Статья 28. Контроль за оборотом оружия",
@@ -457,18 +391,50 @@
       "file": "data/law_150/articles/article_31.json",
       "clean_sha256": "1ef0edb4bcbe5cad5d9268d7e099e22bfd8f47d62df7fc7104bd370963909ed1",
       "content_length": 1939
+    }
+  ],
+  "errors": [
+    {
+      "number": "2",
+      "title": "Виды оружия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/e20da77805af6137b04adab82a47aeb6e2bf0405/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "6",
+      "title": "Ограничения, устанавливаемые на оборот гражданского и служебного оружия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/d542c9b621f4c3b3add21c37bd569cd489aea5e8/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "7",
+      "title": "Обязательные требования к гражданскому и служебному оружию и патронам к нему",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/9fbb02eadd9cf4df3d994899fcfaa408326e5bad/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "9",
+      "title": "Лицензирование приобретения, экспонирования и коллекционирования оружия и патронов к нему",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/ff61e749e3b0c0b85e7f2619e7064161a3dd1e66/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "9.2",
+      "title": "Ведение реестров лицензий и разрешений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/f2237bf1308adefb5cf07363623532506147a5c3/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "27",
+      "title": "Изъятие оружия и патронов к нему",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/2215c48a57ea8ed6877ecb5717f7979a53275552/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
     },
     {
       "number": "32",
       "title": "О признании утратившими силу некоторых законодательных актов в связи с принятием настоящего Федерального закона",
-      "heading": "Статья 32. О признании утратившими силу некоторых законодательных актов в связи с принятием настоящего Федерального закона",
-      "sort_order": 41,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/69c00996fd2cb6d3b08b69e9b72690d91191908b/",
-      "file": "data/law_150/articles/article_32.json",
-      "clean_sha256": "017a88abf990ce495621ac7047f6d02ffecab9c361d94e832e6880426e3ac154",
-      "content_length": 900
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/69c00996fd2cb6d3b08b69e9b72690d91191908b/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
     }
-  ],
-  "errors": []
+  ]
 }
