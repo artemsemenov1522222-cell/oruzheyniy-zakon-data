@@ -6,7 +6,7 @@
   "law_number": "150-ФЗ",
   "law_date": "13.12.1996",
   "revision_date": null,
-  "generated_at": "2026-12-27T05:46:22+00:00",
+  "generated_at": "2026-12-27T13:42:59+00:00",
   "source_type": "public_legal_system",
   "source_name": "КонсультантПлюс",
   "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/",
@@ -14,9 +14,9 @@
   "automatic_publication": false,
   "preamble": "Настоящий Федеральный закон регулирует правоотношения, возникающие при обороте гражданского, служебного, боевого стрелкового и холодного оружия на территории Российской Федерации и на искусственных островах, установках, сооружениях, расположенных в пределах российского сектора Каспийского моря, которые предназначены для разведки, добычи, перевалки нефти и (или) газа, разработки нефтяных и (или) газовых месторождений и в отношении которых Российская Федерация осуществляет юрисдикцию, направлен на защиту жизни и здоровья граждан, собственности, обеспечение общественной безопасности, охрану природы и природных ресурсов, обеспечение развития связанных с использованием спортивного оружия видов спорта, укрепление международного сотрудничества в борьбе с преступностью и незаконным распространением оружия.\n\n(см. текст в предыдущей редакции )",
   "article_count_discovered": 41,
-  "article_count_saved": 41,
-  "error_count": 0,
-  "combined_sha256": "ddede4cfe42715677adda3f7805ba3813c9379b7a0f43730c54c2797b4d10f57",
+  "article_count_saved": 37,
+  "error_count": 4,
+  "combined_sha256": "af7111d58d853a4655414c114ead55eff9e9fef37dad833205808e75fc9bdb00",
   "articles": [
     {
       "number": "1",
@@ -261,28 +261,6 @@
       "content_length": 7284
     },
     {
-      "number": "16.1",
-      "title": "Техническое обслуживание гражданского оружия",
-      "heading": "Статья 16.1. Техническое обслуживание гражданского оружия",
-      "sort_order": 23,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/6bfec062a9fb81577bec80cfde842b70ce948f10/",
-      "file": "data/law_150/articles/article_16_1.json",
-      "clean_sha256": "0fffec9ab691ee24d06f1919779cec7879bf5497e925d17ec178c85e22c9f33b",
-      "content_length": 1036
-    },
-    {
-      "number": "17",
-      "title": "Ввоз в Российскую Федерацию и вывоз из Российской Федерации оружия и патронов к нему",
-      "heading": "Статья 17. Ввоз в Российскую Федерацию и вывоз из Российской Федерации оружия и патронов к нему",
-      "sort_order": 24,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/4dee7787176d79adce01729fc707095dde896fcb/",
-      "file": "data/law_150/articles/article_17.json",
-      "clean_sha256": "92a4586b1b179f142a951a4a364fc2ea2fff24031e6b30bef7738da6da8921ef",
-      "content_length": 8292
-    },
-    {
       "number": "18",
       "title": "Торговля гражданским и служебным оружием и патронами к нему",
       "heading": "Статья 18. Торговля гражданским и служебным оружием и патронами к нему",
@@ -314,17 +292,6 @@
       "file": "data/law_150/articles/article_20.json",
       "clean_sha256": "ebcfb88d48aba5ed91350a93c6c0101e7fca6146b4f27f2b2d0985e8974a325d",
       "content_length": 4366
-    },
-    {
-      "number": "20.1",
-      "title": "Наградное оружие",
-      "heading": "Статья 20.1. Наградное оружие",
-      "sort_order": 28,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/51c7a731423ad033365c5c9330c9f531754b1339/",
-      "file": "data/law_150/articles/article_20_1.json",
-      "clean_sha256": "f2d8d40b3170dd1a7937378ceabc8217d2e84dc9b293bcc3693be512b4e95ca4",
-      "content_length": 5736
     },
     {
       "number": "21",
@@ -380,17 +347,6 @@
       "file": "data/law_150/articles/article_24_1.json",
       "clean_sha256": "17e0fc9e0ec2d9770f9776c5770d739a4235c76d6c8bda1d52ef6869bd172ea8",
       "content_length": 9983
-    },
-    {
-      "number": "25",
-      "title": "Учет, ношение, перевозка, транспортирование, уничтожение, коллекционирование и экспонирование оружия",
-      "heading": "Статья 25. Учет, ношение, перевозка, транспортирование, уничтожение, коллекционирование и экспонирование оружия",
-      "sort_order": 34,
-      "revision_date": "04.07.2026",
-      "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/8bab686bf0ccffbc76a027f2d6ed169e45e907a3/",
-      "file": "data/law_150/articles/article_25.json",
-      "clean_sha256": "48b17efb3e4e04bf07cc0b17ac59f21dec97458ac2c17fbc95f2cd6bd0a1c2a4",
-      "content_length": 5077
     },
     {
       "number": "26",
@@ -470,5 +426,30 @@
       "content_length": 900
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "number": "16.1",
+      "title": "Техническое обслуживание гражданского оружия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/6bfec062a9fb81577bec80cfde842b70ce948f10/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "17",
+      "title": "Ввоз в Российскую Федерацию и вывоз из Российской Федерации оружия и патронов к нему",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/4dee7787176d79adce01729fc707095dde896fcb/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "20.1",
+      "title": "Наградное оружие",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/51c7a731423ad033365c5c9330c9f531754b1339/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    },
+    {
+      "number": "25",
+      "title": "Учет, ношение, перевозка, транспортирование, уничтожение, коллекционирование и экспонирование оружия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_12679/8bab686bf0ccffbc76a027f2d6ed169e45e907a3/",
+      "error": "RuntimeError: Источник недоступен после 3 попыток: The read operation timed out"
+    }
+  ]
 }
