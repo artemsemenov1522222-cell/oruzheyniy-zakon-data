@@ -6,7 +6,7 @@
   "law_number": "150-ФЗ",
   "law_date": "13.12.1996",
   "revision_date": null,
-  "generated_at": "2026-12-30T06:26:39+00:00",
+  "generated_at": "2026-12-30T19:33:19+00:00",
   "source_type": "public_legal_system",
   "source_name": "КонсультантПлюс",
   "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/",
@@ -16,7 +16,7 @@
   "article_count_discovered": 41,
   "article_count_saved": 41,
   "error_count": 0,
-  "combined_sha256": "ddede4cfe42715677adda3f7805ba3813c9379b7a0f43730c54c2797b4d10f57",
+  "combined_sha256": "6c8f7f267aacc0fde7acfe87527289d62fa30a42fe8b9d125d47cbc7ba28df03",
   "articles": [
     {
       "number": "1",
@@ -26,8 +26,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/5e33af69996cb112109c48ef6d708c5fdef22712/",
       "file": "data/law_150/articles/article_1.json",
-      "clean_sha256": "a544581f0c9a5b6bb29cfbadcad104d13cec631ece8f27f213ce73c328be0d7e",
-      "content_length": 9950
+      "clean_sha256": "6935f8d48090dd180b732162a303d277335ebf369d0a0abffc5fca9bdd07d32f",
+      "content_length": 9994
     },
     {
       "number": "2",
@@ -48,8 +48,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/5fc236425073a56a93e21dac7be959c333bcb8bf/",
       "file": "data/law_150/articles/article_3.json",
-      "clean_sha256": "99082a4ffeafb0abe3e118639afef436aa30a81c71e5a9cea25eb5f9c2acb52d",
-      "content_length": 5275
+      "clean_sha256": "7e55d73873fc1008cf7a8169e47f4d5a6ae445e64ed59429062a6a7a1462c858",
+      "content_length": 5277
     },
     {
       "number": "3.1",
@@ -136,8 +136,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/ff61e749e3b0c0b85e7f2619e7064161a3dd1e66/",
       "file": "data/law_150/articles/article_9.json",
-      "clean_sha256": "64abee5c9c7a1da35fcc627652f4f10a8b8b96bf291b1dd9e62db6d438639ec5",
-      "content_length": 8210
+      "clean_sha256": "ff6aebbe5c750366fb5a999af293e283b08efd5c84c6bd712db786261899274a",
+      "content_length": 8358
     },
     {
       "number": "9.1",
@@ -213,8 +213,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/bf02c10cdff4f0e8585bde194e0f1e786b56f897/",
       "file": "data/law_150/articles/article_13.json",
-      "clean_sha256": "602c51eed89c2141b18780a59b116650ca918000aeb24acd64f9bd3d80846f4f",
-      "content_length": 34513
+      "clean_sha256": "3721fc8833554d0c1e3ade71c21800aa3829a026f644c7e7c7a3fa2a9d7b5619",
+      "content_length": 34596
     },
     {
       "number": "13.1",
@@ -224,8 +224,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/cabff41d2176a892c31894e501f44d55c2f1d2db/",
       "file": "data/law_150/articles/article_13_1.json",
-      "clean_sha256": "ff4ca9904a85fd25fbbdabcb0fb2b56fecc02a656dae2ae7d745dec9f15e4864",
-      "content_length": 3594
+      "clean_sha256": "de22427736c177e9ff06e6489b65026b6160528bf19c59743720910f610a76a8",
+      "content_length": 3077
     },
     {
       "number": "14",
@@ -389,8 +389,8 @@
       "revision_date": "04.07.2026",
       "source_url": "https://www.consultant.ru/document/cons_doc_LAW_12679/8bab686bf0ccffbc76a027f2d6ed169e45e907a3/",
       "file": "data/law_150/articles/article_25.json",
-      "clean_sha256": "48b17efb3e4e04bf07cc0b17ac59f21dec97458ac2c17fbc95f2cd6bd0a1c2a4",
-      "content_length": 5077
+      "clean_sha256": "a0770a4ddfe31ca9a9206aeed8438b1b90730bc2cd220b1ab1afd66244fc367a",
+      "content_length": 5076
     },
     {
       "number": "26",
