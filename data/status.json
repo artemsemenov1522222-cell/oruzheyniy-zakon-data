@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T19:52:03+00:00",
+  "generated_at": "2027-01-01T06:55:01+00:00",
   "overall_status": "partial",
   "total": 4,
   "successful": 2,
@@ -19,7 +19,7 @@
       "source_type": "official_api",
       "trust_level": "primary",
       "status": "error",
-      "checked_at": "2026-12-31T19:49:53+00:00",
+      "checked_at": "2027-01-01T06:52:53+00:00",
       "previous_snapshot_available": false,
       "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error timed out>"
     },
@@ -30,7 +30,7 @@
       "source_type": "official_publication_copy",
       "trust_level": "primary_publication",
       "status": "ok",
-      "checked_at": "2026-12-31T19:49:53+00:00",
+      "checked_at": "2027-01-01T06:52:53+00:00",
       "sha256": "863cd588de2948d83db41340815692986bf4881352a656c1ec1242876187e904",
       "snapshot_file": "data/snapshots/rg_236_fz.json"
     },
@@ -41,8 +41,8 @@
       "source_type": "public_legal_system",
       "trust_level": "verification",
       "status": "ok",
-      "checked_at": "2026-12-31T19:49:53+00:00",
-      "sha256": "43a33a31ae25f54714f9fd8ed593a281c0d798d03b619b944fd795e2d8a0bca6",
+      "checked_at": "2027-01-01T06:52:53+00:00",
+      "sha256": "c77d14aa45e3008b861214260e10866de20a1f0ce9ba44de5c42233a36401a7d",
       "snapshot_file": "data/snapshots/consultant_150_fz.json"
     },
     {
@@ -52,7 +52,7 @@
       "source_type": "official_agency",
       "trust_level": "primary_guidance",
       "status": "error",
-      "checked_at": "2026-12-31T19:49:53+00:00",
+      "checked_at": "2027-01-01T06:52:53+00:00",
       "previous_snapshot_available": true,
       "error": "RuntimeError: Источник недоступен после 2 попыток: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
     }
